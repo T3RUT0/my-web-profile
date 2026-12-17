@@ -43,6 +43,12 @@
             background: linear-gradient(135deg, #6366f1, #a855f7);
             border-radius: 50%;
         }
+        .avatar { 
+            overflow: hidden; 
+        }
+        .avatar img {
+            width: 100%; height: 100%; object-fit: cover; 
+        }
 
         h1 {
             font-size: 28px;
@@ -79,7 +85,7 @@
 </head>
 <body>
     <div class="card">
-        <div class="avatar"></div>
+        <div class="avatar"><img src="profile.png" alt="รูปโปรไฟล์"></div>
         <h1>สวัสดีครับ</h1>
         <p>นี่คือเว็บโปรไฟล์ของผมบน GitHub</p>
         <ul>
